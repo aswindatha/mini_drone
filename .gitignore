@@ -1,0 +1,31 @@
+# Local agent/tooling assets (not part of the project deliverables)
+skill/
+
+# KiCad local/session + backup artifacts
+*.lck
+*.kicad_prl
+*-bak
+*-backups/
+fp-info-cache
+cache/
+*.dcm-bak
+*.zip-cache
+
+# Debug / runtime output from the Python ground station
+*.log
+packet_log.txt
+height_hold_packets.txt
+
+# IDE settings
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS cruft
+Thumbs.db
+.DS_Store
