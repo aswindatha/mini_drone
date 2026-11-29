@@ -1,0 +1,2103 @@
+** Drc report for LieWingV2.6.C.kicad_pcb **
+** Created on 2026-11-30T03:49:35 **
+** Report includes: Errors **
+
+** Found 523 DRC violations **
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of J2)
+    Rule: keepout area of J2; error
+[items_not_allowed]: Items not allowed (keepout area of J2)
+    Rule: keepout area of J2; error
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1490 mm)
+    Local override; error
+    @(160.5591 mm, 83.1700 mm): Track [+BATT] on F.Cu, length 0.3624 mm
+    @(160.8800 mm, 82.0900 mm): PTH pad 2 [GND] of J2
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(167.0105 mm, 69.0360 mm): Track [+BATT] on F.Cu, length 2.1409 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(169.6558 mm, 66.3771 mm): Track [+BATT] on F.Cu, length 1.5120 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(161.1593 mm, 78.1066 mm): Track [+BATT] on F.Cu, length 1.5070 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(161.2745 mm, 83.8854 mm): Track [+BATT] on F.Cu, length 0.4598 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(161.1310 mm, 78.3945 mm): Track [+BATT] on F.Cu, length 0.2928 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(162.3884 mm, 83.5630 mm): Track [+BATT] on F.Cu, length 0.6231 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1540 mm)
+    Local override; error
+    @(160.5591 mm, 83.1700 mm): Track [+BATT] on F.Cu, length 0.3624 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1883 mm)
+    Local override; error
+    @(122.5559 mm, 121.6541 mm): Track [+BATT] on B.Cu, length 2.2827 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(153.1475 mm, 90.7662 mm): Track [+3V3] on F.Cu, length 1.2205 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(165.4655 mm, 73.9968 mm): Track [+BATT] on F.Cu, length 1.2309 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(131.3395 mm, 81.7870 mm): Track [/MOT_4] on F.Cu, length 0.0445 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(163.0475 mm, 99.7583 mm): Track [+3V3] on B.Cu, length 2.8603 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(131.9555 mm, 90.6424 mm): Track [/TX] on B.Cu, length 0.0987 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(131.9555 mm, 88.1168 mm): Track [/TX] on B.Cu, length 0.0987 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(131.0000 mm, 107.4745 mm): Track [/IO48] on F.Cu, length 1.4291 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8212 mm, 115.1903 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0130 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1848 mm)
+    Local override; error
+    @(157.8912 mm, 114.2073 mm): Track (arc) [+3V3] on F.Cu, length 0.4424 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(167.8776 mm, 88.0761 mm): Track (arc) [+3V3] on B.Cu, length 3.7943 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.6437 mm, 98.9925 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.0475 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1530 mm)
+    Local override; error
+    @(153.6348 mm, 76.3535 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0972 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(146.0478 mm, 75.7889 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0956 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.0734 mm, 76.6511 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0967 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.1051 mm, 76.4496 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0952 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.0252 mm, 75.1279 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0816 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.2229 mm, 76.6640 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0952 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.9671 mm, 75.2683 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0816 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1540 mm)
+    Local override; error
+    @(129.2390 mm, 101.1905 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0199 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.6026 mm, 73.7968 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.6890 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.1726 mm, 76.6135 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0952 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(126.6923 mm, 106.7738 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.8460 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.2393 mm, 75.2988 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.1629 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1533 mm)
+    Local override; error
+    @(131.1685 mm, 83.1185 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.6089 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.2393 mm, 75.2988 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.1629 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(147.9041 mm, 76.3662 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0956 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(155.9084 mm, 76.7196 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0967 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.2803 mm, 77.4361 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0820 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1567 mm)
+    Local override; error
+    @(130.2114 mm, 100.7468 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.7973 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1491 mm)
+    Local override; error
+    @(131.2531 mm, 77.0028 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 2.8957 mm
+    @(133.1624 mm, 80.8776 mm): Track [/SCL1] on B.Cu, length 2.4208 mm
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(155.8735 mm, 76.4021 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.1931 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(163.4807 mm, 77.7693 mm): Track [+BATT] on F.Cu, length 0.3244 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.3868 mm, 76.7316 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0952 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(159.3721 mm, 75.3398 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0820 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1962 mm)
+    Local override; error
+    @(126.0599 mm, 110.0054 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.6920 mm
+    @(126.2765 mm, 109.0040 mm): PTH pad 3 [/RX] of J5
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.7429 mm, 73.6850 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.6731 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.4224 mm, 76.4141 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.1901 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.1910 mm, 76.4369 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0967 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(155.3439 mm, 75.8724 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0971 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.4703 mm, 73.9143 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0956 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.5137 mm, 86.1438 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.1497 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(130.5838 mm, 84.0737 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.1497 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(131.2531 mm, 77.0028 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 2.8957 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1718 mm)
+    Local override; error
+    @(131.3600 mm, 78.5592 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.9720 mm
+    @(131.5150 mm, 79.2303 mm): Track (arc) [/SCL1] on B.Cu, length 1.8298 mm
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(126.0599 mm, 110.0054 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.6920 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1531 mm)
+    Local override; error
+    @(131.1685 mm, 83.1185 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.6089 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.0684 mm, 75.0847 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0816 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.4224 mm, 76.4141 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.1901 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.8927 mm, 74.7803 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0410 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(126.7661 mm, 104.7976 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.9025 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.2820 mm, 106.7075 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0435 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1551 mm)
+    Local override; error
+    @(129.1456 mm, 101.1518 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0199 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.9608 mm, 107.0287 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.1185 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(155.8736 mm, 76.4021 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.1931 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1760 mm)
+    Local override; error
+    @(126.0599 mm, 107.8510 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.6324 mm
+    @(126.2765 mm, 109.0040 mm): PTH pad 3 [/RX] of J5
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.5530 mm, 107.4365 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0089 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.4540 mm, 107.5355 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0013 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.4614 mm, 107.5281 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0052 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4786 mm, 106.5109 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0011 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.7740 mm, 75.8335 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0819 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.1225 mm, 76.6019 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0967 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(126.0599 mm, 110.0054 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.6920 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.0026 mm, 106.9869 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0591 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.4703 mm, 77.1430 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 10.3548 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3836 mm, 106.6059 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0152 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4605 mm, 106.5290 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0087 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.7003 mm, 74.9876 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0409 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4482 mm, 106.5413 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.2425 mm, 77.0410 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0485 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4467 mm, 106.5428 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.5988 mm, 76.5462 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0485 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.7978 mm, 107.1917 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0173 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(165.2978 mm, 74.1480 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 1.8013 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(131.1685 mm, 81.0700 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.1915 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.0594 mm, 77.0429 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0478 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4451 mm, 106.5444 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0871 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(155.8250 mm, 74.1595 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0972 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4498 mm, 106.5397 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.8771 mm, 107.1124 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0474 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.2204 mm, 106.7691 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0358 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.2088 mm, 75.0266 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 0.0816 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4775 mm, 106.5120 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.0737 mm, 106.9158 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0237 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3547 mm, 106.6348 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0054 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4498 mm, 106.5397 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4775 mm, 106.5120 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(144.6935 mm, 76.3662 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 1.9462 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3251 mm, 106.6644 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0174 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.4886 mm, 107.5009 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0384 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.4577 mm, 107.5318 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0013 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(129.4935 mm, 100.0290 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.1320 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(129.9775 mm, 98.9925 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 12.8487 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.0569 mm, 106.9326 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0177 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9400 mm, 77.0028 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 1.5272 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.8436 mm, 107.1459 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0474 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.6944 mm, 107.2951 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0722 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1490 mm)
+    Local override; error
+    @(133.8601 mm, 79.6099 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 1.0250 mm
+    @(133.1624 mm, 80.8776 mm): Track [/SCL1] on B.Cu, length 2.4208 mm
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.6381 mm, 75.1377 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0410 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4544 mm, 106.5351 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0027 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.7766 mm, 107.2129 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0047 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3128 mm, 106.6767 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0435 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.1178 mm, 74.6870 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0410 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1586 mm)
+    Local override; error
+    @(158.6000 mm, 73.6850 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.3550 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(129.1885 mm, 104.7976 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 3.6071 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.5467 mm, 107.4428 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0821 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(144.8175 mm, 76.8185 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0478 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(129.1200 mm, 83.1185 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.9551 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(133.8601 mm, 79.6099 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 1.0250 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4524 mm, 106.5370 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0033 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.0444 mm, 106.9451 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0591 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.7610 mm, 107.2285 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0220 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.0177 mm, 77.1273 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0485 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.7978 mm, 107.1917 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0127 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.7888 mm, 107.2007 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0127 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.1951 mm, 106.7944 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.1066 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3586 mm, 106.6309 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0054 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.1198 mm, 106.8697 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0414 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3728 mm, 106.6167 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0152 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4790 mm, 106.5105 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.0905 mm, 106.8990 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0237 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(158.3490 mm, 74.2910 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.1783 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.4568 mm, 107.5327 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0026 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.7766 mm, 107.2129 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0220 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.4882 mm, 76.8130 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0485 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.6944 mm, 107.2951 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.1000 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.2512 mm, 106.7383 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0435 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3620 mm, 106.6275 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0049 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3436 mm, 106.6459 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0261 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(127.6237 mm, 107.3658 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.1000 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(131.3600 mm, 78.5592 mm): Track (arc) [Net-(J12-Pin_5)] on B.Cu, length 1.9720 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.3436 mm, 106.6459 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0103 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(129.1962 mm, 101.1518 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.4050 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(145.2807 mm, 77.1278 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0478 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(128.4605 mm, 106.5290 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0218 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1407 mm)
+    Local override; error
+    @(144.1402 mm, 75.0573 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 0.4345 mm
+    @(144.6906 mm, 76.0053 mm): Track [/SCL1] on F.Cu, length 8.9636 mm
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(156.6145 mm, 76.3535 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 1.0137 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(144.7211 mm, 76.6020 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.0478 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(157.2803 mm, 74.6740 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 0.3224 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9400 mm, 75.4757 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(158.6000 mm, 73.3300 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(163.4965 mm, 74.1480 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9400 mm, 75.4757 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(163.4965 mm, 74.1480 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(158.6000 mm, 73.3300 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(144.6935 mm, 74.4200 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(123.9055 mm, 111.3990 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(144.6935 mm, 75.0573 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 0.6373 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9067 mm, 75.8939 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 0.5371 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(144.1402 mm, 75.0573 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 0.4345 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1530 mm)
+    Local override; error
+    @(144.1402 mm, 75.0573 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 0.4345 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1407 mm)
+    Local override; error
+    @(144.1402 mm, 75.6106 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 6.2664 mm
+    @(144.6906 mm, 76.0053 mm): Track [/SCL1] on F.Cu, length 8.9636 mm
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(123.9055 mm, 111.3990 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(161.0216 mm, 74.7264 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 1.0967 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1565 mm)
+    Local override; error
+    @(135.4179 mm, 75.6636 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 0.3562 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(144.6935 mm, 74.4200 mm): Via [Net-(J12-Pin_5)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1530 mm)
+    Local override; error
+    @(137.8739 mm, 74.9267 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 0.5371 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(162.0090 mm, 73.7390 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 0.0392 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(162.9572 mm, 74.1480 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 0.5393 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4179 mm, 75.2100 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 1.4889 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(144.1402 mm, 75.6106 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 6.2664 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(161.0216 mm, 73.3300 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 2.4216 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1953 mm)
+    Local override; error
+    @(123.5525 mm, 112.0016 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 0.4404 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1801 mm)
+    Local override; error
+    @(123.9055 mm, 111.3990 mm): Track [Net-(J12-Pin_5)] on F.Cu, length 0.2496 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(133.2240 mm, 116.7230 mm): Track [Net-(J11-Pin_8)] on B.Cu, length 0.7695 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(162.9573 mm, 72.8461 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 1.0225 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(132.4545 mm, 116.7230 mm): Via [Net-(J11-Pin_8)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1633 mm)
+    Local override; error
+    @(132.1369 mm, 116.7230 mm): Track [Net-(J11-Pin_8)] on F.Cu, length 0.3176 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.6746 mm, 113.0419 mm): Track [Net-(J11-Pin_8)] on B.Cu, length 4.4364 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(132.4545 mm, 116.7230 mm): Via [Net-(J11-Pin_8)] on F.Cu - B.Cu
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6514 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0030 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(123.9055 mm, 110.0054 mm): Track [Net-(J12-Pin_5)] on B.Cu, length 1.3936 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4927 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0001 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5043 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0001 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9017 mm, 117.1098 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(133.2240 mm, 114.8653 mm): Track (arc) [Net-(J11-Pin_8)] on B.Cu, length 1.4591 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.4987 mm, 115.5128 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0060 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(139.1189 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0463 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(133.2945 mm, 115.8900 mm): Track (arc) [Net-(J11-Pin_7)] on B.Cu, length 1.5700 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.1221 mm, 115.8894 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6030 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0023 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(139.6400 mm, 112.9499 mm): Track (arc) [Net-(J11-Pin_7)] on B.Cu, length 0.9756 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2468 mm, 114.7647 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0025 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(132.1370 mm, 116.0145 mm): Track (arc) [Net-(J11-Pin_8)] on F.Cu, length 0.5564 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4925 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0027 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.7772 mm, 116.2343 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0288 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3053 mm, 114.7062 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0110 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9463 mm, 115.0652 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8212 mm, 115.1903 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0055 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3296 mm, 114.6819 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6716 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0087 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.1065 mm, 115.9050 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0201 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5039 mm, 116.6195 mm): Track (arc) [Net-(J11-Pin_7)] on B.Cu, length 0.0007 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4725 mm, 115.7685 mm): Track (arc) [Net-(J11-Pin_7)] on B.Cu, length 1.2382 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.6759 mm, 116.3356 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0146 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5809 mm, 115.4306 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0017 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.0866 mm, 115.9249 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0081 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5120 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.6760 mm, 115.3355 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0152 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8690 mm, 117.1425 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0178 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.2976 mm, 115.7139 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0726 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1531 mm)
+    Local override; error
+    @(124.1551 mm, 112.0016 mm): Track (arc) [Net-(J12-Pin_5)] on F.Cu, length 0.4733 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8772 mm, 115.1343 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0040 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5531 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5098 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5821 mm, 115.4294 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0017 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6050 mm, 113.9722 mm): Track (arc) [Net-(J11-Pin_8)] on B.Cu, length 1.0334 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8716 mm, 115.1399 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0040 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.2991 mm, 116.7124 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0033 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4752 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6007 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.0866 mm, 115.9249 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0363 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.9340 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.1910 mm, 116.8204 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0713 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.9345 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8992 mm, 117.1123 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.3388 mm, 116.6727 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0341 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1506 mm, 114.8609 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0085 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5331 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9068 mm, 115.1047 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0100 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7558 mm, 117.2557 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0009 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7906 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6397 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.0495 mm, 114.9620 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0209 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8011 mm, 117.2104 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0009 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7734 mm, 117.2381 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0107 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.6551 mm, 116.3564 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0139 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9195 mm, 115.0920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0060 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6424 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0016 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2168 mm, 114.7947 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7533 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0054 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2450 mm, 114.7665 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6483 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0027 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4810 mm, 116.5305 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0043 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.7661 mm, 115.2453 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0056 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.6396 mm, 115.3718 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0415 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3563 mm, 114.6551 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5256 mm, 116.4859 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0179 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3053 mm, 114.7062 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3504 mm, 114.6611 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0030 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4849 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.0252 mm, 114.9863 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.9235 mm, 116.0880 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0543 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.8687 mm, 116.1427 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.1006 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9744 mm, 115.0370 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8419 mm, 117.1696 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0374 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5727 mm, 115.4388 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0182 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6424 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.7264 mm, 116.2850 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0146 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9061 mm, 117.1054 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0053 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.8047 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0043 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4736 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5331 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0011 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4747 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6082 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0051 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8998 mm, 115.1117 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9017 mm, 117.1098 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0009 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7633 mm, 117.2482 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2827 mm, 114.7288 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0110 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7180 mm, 117.2935 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.8851 mm, 116.1264 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0232 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9744 mm, 115.0370 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0040 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9897 mm, 117.0218 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0142 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8402 mm, 115.1713 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0110 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3282 mm, 114.6833 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4487 mm, 116.5628 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0007 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7928 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9139 mm, 115.0976 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.4987 mm, 115.5128 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0208 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4833 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.0495 mm, 114.9620 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0135 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5542 mm, 116.4573 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0083 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5872 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0037 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6456 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0027 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4866 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.1578 mm, 115.8537 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0181 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5223 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8744 mm, 115.1371 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0040 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5179 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.0828 mm, 116.9287 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2750 mm, 114.7365 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.2415 mm, 116.7700 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0713 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9223 mm, 115.0892 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7281 mm, 117.2834 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0044 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.0778 mm, 116.9337 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0151 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6305 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.2583 mm, 116.7532 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0237 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1154 mm, 114.8961 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0135 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4839 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7138 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7740 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0057 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.6059 mm, 116.4056 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0126 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5832 mm, 116.4283 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0017 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5266 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.9755 mm, 116.0360 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0192 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5776 mm, 116.4339 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4956 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0030 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.0853 mm, 116.9262 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6082 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0061 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9575 mm, 115.0540 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6976 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0087 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3408 mm, 114.6706 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4729 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0003 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(139.1650 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0461 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.2976 mm, 115.7139 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0661 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5764 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0108 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5832 mm, 116.4283 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2056 mm, 114.8059 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.8534 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0032 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7993 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0011 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.9692 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0233 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1700 mm, 114.8415 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0189 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8120 mm, 115.1995 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0075 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.9219 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0225 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.6148 mm, 116.3967 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0291 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.0347 mm, 114.9768 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0095 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4844 mm, 116.5270 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0046 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5885 mm, 115.4229 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0091 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9276 mm, 115.0839 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0030 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5142 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7633 mm, 117.2482 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8011 mm, 117.2104 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0178 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.7583 mm, 115.2532 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0056 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4231 mm, 116.5883 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0146 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5991 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0026 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6197 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0011 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.2463 mm, 115.7652 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0313 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7311 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0065 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9294 mm, 117.0821 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0142 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8068 mm, 115.2047 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0279 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.0803 mm, 116.9312 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7533 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0150 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.1207 mm, 115.8908 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0201 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9519 mm, 115.0596 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.9334 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.6026 mm, 115.4089 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0108 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4818 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0007 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.0266 mm, 114.9849 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.1237 mm, 116.8878 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0374 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5257 mm, 115.4858 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0147 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5785 mm, 115.4330 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0083 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4844 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2489 mm, 114.7626 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0030 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2521 mm, 114.7594 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5909 mm, 116.4205 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0046 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.7544 mm, 115.2571 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0056 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5288 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9237 mm, 115.0878 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.6148 mm, 116.3967 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0126 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5244 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.0872 mm, 114.9243 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0399 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9406 mm, 115.0709 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9394 mm, 117.0721 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0142 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.3014 mm, 116.7100 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0033 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1464 mm, 114.8651 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0095 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5877 mm, 116.4238 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0046 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7843 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0046 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9276 mm, 115.0839 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0025 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5872 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0108 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1478 mm, 114.8637 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6348 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.6452 mm, 116.3663 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0139 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4531 mm, 116.5584 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0063 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2225 mm, 114.7890 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.0149 mm, 116.9966 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0400 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.2242 mm, 115.7873 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0100 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7993 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6370 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1154 mm, 114.8961 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0399 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1506 mm, 114.8609 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5309 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7212 mm, 117.2903 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0009 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2535 mm, 114.7580 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4812 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7382 mm, 117.2733 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0142 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2112 mm, 114.8003 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8772 mm, 115.1343 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5497 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0051 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6889 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0087 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4477 mm, 116.5638 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0069 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.9329 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0110 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.6656 mm, 116.3459 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0146 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8688 mm, 115.1427 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9696 mm, 117.0419 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0142 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.8209 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5136 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5536 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.2170 mm, 115.7944 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0100 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6803 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0087 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9061 mm, 117.1054 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0044 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6385 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0001 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.8317 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0108 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4718 mm, 116.5397 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0132 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5656 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0037 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.4277 mm, 115.5838 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0095 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1999 mm, 114.8116 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0040 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4826 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0008 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.0671 mm, 116.9444 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0338 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7099 mm, 117.3016 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0018 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8916 mm, 117.1199 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0107 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.3873 mm, 116.6242 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0285 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7235 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0011 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5996 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.6975 mm, 115.3140 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0152 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6370 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0007 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.3922 mm, 116.6192 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0069 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5661 mm, 116.4454 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0003 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7062 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0087 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8811 mm, 115.1304 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0045 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4780 mm, 116.5335 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0043 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3268 mm, 114.6847 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8293 mm, 115.1822 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0045 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8265 mm, 115.1850 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.0410 mm, 115.9705 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0927 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4428 mm, 116.5687 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0146 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.6026 mm, 115.4089 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0199 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3127 mm, 114.6988 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0100 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4730 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0001 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5043 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0030 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5619 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0057 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7192 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0043 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3253 mm, 114.6861 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0060 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7155 mm, 117.2960 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.9692 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0114 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7130 mm, 117.2985 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.8941 mm, 115.1174 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0140 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.6759 mm, 116.3356 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0424 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6514 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0028 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5004 mm, 116.5111 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0033 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(139.3035 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.1385 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.3388 mm, 116.6727 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0402 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.4840 mm, 115.5274 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0208 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5143 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0001 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.2847 mm, 116.7268 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0374 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5151 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0008 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9193 mm, 117.0922 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0142 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4128 mm, 116.5986 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0146 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6218 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0022 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9350 mm, 115.0765 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7080 mm, 117.3035 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0009 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.0178 mm, 114.9937 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0189 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2507 mm, 114.7608 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6402 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5965 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0057 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.3147 mm, 116.6968 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0154 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5527 mm, 115.4588 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0382 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.9139 mm, 115.0976 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0100 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9797 mm, 117.0318 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0142 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5120 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0016 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2591 mm, 114.7524 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0060 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5385 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0061 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.8187 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0108 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3482 mm, 114.6633 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0025 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5151 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0007 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.0410 mm, 115.9705 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0282 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5527 mm, 115.4588 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0100 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.0149 mm, 116.9966 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0285 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2489 mm, 114.7626 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8558 mm, 117.1557 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0196 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.4025 mm, 116.6089 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0146 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.6485 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0001 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5385 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0043 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8155 mm, 117.1960 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0196 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.5542 mm, 116.4573 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0252 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7206 mm, 117.2909 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(139.3035 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.3365 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3549 mm, 114.6566 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.8967 mm, 117.1148 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.0280 mm, 114.9835 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.3038 mm, 116.7077 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0033 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7797 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0057 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.5153 mm, 115.4962 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0087 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.1237 mm, 116.8878 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0239 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2676 mm, 114.7439 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0100 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7250 mm, 117.2865 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0053 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.1397 mm, 114.8718 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0209 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.1336 mm, 115.8779 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0162 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3535 mm, 114.6580 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.2099 mm, 115.8015 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0212 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(136.3860 mm, 115.6255 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0589 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.9595 mm, 117.0519 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0142 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(135.7161 mm, 116.2953 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0146 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4726 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0001 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3574 mm, 114.6541 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0010 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.4956 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0057 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.3563 mm, 114.6551 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0005 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(134.7583 mm, 117.2532 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0036 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.5536 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0026 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2549 mm, 114.7566 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0020 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(138.7884 mm, 114.1920 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0007 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[clearance]: Clearance violation (board minimum clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(137.2394 mm, 114.7721 mm): Track [Net-(J11-Pin_7)] on B.Cu, length 0.0080 mm
+    @(122.2200 mm, 80.9800 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(97.3771 mm, 46.1739 mm): Segment on Edge.Cuts
+    @(98.7896 mm, 49.2618 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(99.0347 mm, 141.4860 mm): Arc on Edge.Cuts
+    @(102.4688 mm, 142.7579 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(110.6596 mm, 58.5384 mm): Arc on Edge.Cuts
+    @(110.4933 mm, 60.8409 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(110.6270 mm, 129.7906 mm): Arc on Edge.Cuts
+    @(113.8916 mm, 131.1029 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(180.7571 mm, 62.1499 mm): Segment on Edge.Cuts
+    @(181.0537 mm, 56.6862 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(179.3852 mm, 127.5630 mm): Segment on Edge.Cuts
+    @(184.4458 mm, 127.7135 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(194.4964 mm, 45.6387 mm): Segment on Edge.Cuts
+    @(192.3196 mm, 45.6048 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(193.0825 mm, 144.1740 mm): Segment on Edge.Cuts
+    @(195.7674 mm, 138.7936 mm): Polygon [<no net>] on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(97.3771 mm, 46.1739 mm): Segment on Edge.Cuts
+    @(98.7909 mm, 49.2631 mm): Polygon [<no net>] on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(99.0347 mm, 141.4860 mm): Arc on Edge.Cuts
+    @(102.4670 mm, 142.7591 mm): Polygon [<no net>] on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(110.6596 mm, 58.5384 mm): Arc on Edge.Cuts
+    @(110.4946 mm, 60.8422 mm): Polygon [<no net>] on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(110.6270 mm, 129.7906 mm): Arc on Edge.Cuts
+    @(113.8898 mm, 131.1041 mm): Polygon [<no net>] on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(179.3852 mm, 127.5630 mm): Segment on Edge.Cuts
+    @(184.4504 mm, 127.7075 mm): Polygon [<no net>] on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(180.7571 mm, 62.1499 mm): Segment on Edge.Cuts
+    @(184.7075 mm, 60.3503 mm): Polygon [<no net>] on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(193.0825 mm, 144.1740 mm): Segment on Edge.Cuts
+    @(195.7646 mm, 138.8048 mm): Polygon [<no net>] on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(194.4964 mm, 45.6387 mm): Segment on Edge.Cuts
+    @(195.9633 mm, 49.2669 mm): Polygon [<no net>] on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clearance
+    - Silkscreen clipped by solder mask
+    - Silkscreen clipped by board edge
+    - Text height out of range
+    - Text thickness out of range
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+    - Footprint not found in libraries
+    - Footprint doesn't match copy in library
+
+** End of Report **

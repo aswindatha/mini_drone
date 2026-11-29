@@ -1,0 +1,102 @@
+# LiteWing V2.6.C → Toy Edition — CHANGELOG
+
+Copy of `hardware/LieWingV2.6.C` → `hardware/LieWingV2.6.C-ToyEdition`.
+**The original V2.6.C was never edited.** Pristine copies kept in
+`_pristine/`. Board outline (100×100 mm) and motor-to-motor span UNCHANGED.
+TP4056 charger and the 3.3 V LDO are RETAINED (safety).
+
+Robu single-unit prices (INR). "Saving" vs the ₹1,209 full-design robu BOM.
+Prices are retail single-unit; robu is a hobby/module retailer, so several
+bare SMD parts are `[approx]`/`[external]` — see `hardware/bom/toy-edition-bom.csv`.
+
+## PART A — Deletions (applied to `.kicad_sch`, verified via kicad-cli netlist)
+
+| Ref | Part | Robu ₹ | Reason | Status |
+|---|---|---|---|---|
+| U5 | CH340K USB-UART | 77 | ESP32-S2 native USB; redundant | **deleted** |
+| U6 | 2N27002DW auto-reset | 1.68 | native USB-JTAG auto-reset | **deleted** |
+| R9,R10 | 1k UART series | 0.2 | with U5/U6 removal | **deleted** |
+| R1,R2 | 5.1k CC | 0.2 | Micro-USB has no CC (B5) | **deleted** |
+| J6 | buzzer/IO header | 0 | buzzer removed; frees GPIO38/39 | **deleted** |
+| LED2–LED6 | 5 LEDs | ~7 | keep 1 RGB (LED1) only | **deleted** |
+| U1 | AO3401A PMOS | 9 | power-path (buggy, see A4) | **deleted** |
+| D1 | SS34 Schottky | 3.57 | power-path ORing | **deleted** |
+| R28,R29,R30 | 0Ω jumpers | 0.3 | hardwire to traces | **deleted (net short = GUI)** |
+
+A4 CRITICAL: `+BATT → LDO IN` must become a **direct** connection (no PMOS gap).
+The V2.6.C netlist routed +BATT to U1 drain and VBUS to U1 source — source/drain
+were such that **battery-only flight did not work**. This fix is a net rewiring
+operation on geometry → **REMAINING GUI WORK** (see README). Added parts
+(10µF+100nF on LDO input, TP_BATT) are footprint/placement work → GUI.
+
+## PART B — Swaps (documented; symbol/footprint replacement = GUI)
+
+| Ref | From | To | Robu ₹ | Saving | Status |
+|---|---|---|---|---|---|
+| U8 | ESP32-S3-WROOM-1 | **ESP32-S2-WROOM** | 339 (S2-MINI-2) | −120 | GUI (footprint + pad map differ) |
+| U7 | MPU6050 | **QMI8658A** (addr 0x6A) | 135 (out) | −251 | GUI + firmware scaffold |
+| U2 | SPX3819 | **AMS1117-3.3** | 12 | −15 | GUI (SOT-23-5→SOT-223) |
+| T1–T4 | IRLML6344 | **AO3400A** | 11 ea | ~0 | **relabel applied (sch+pcb); same SOT-23, zero routing impact** |
+| J1 | USB-C | **Micro-USB** | 3.37 | −38 | GUI |
+| D2–D5 | 1N4148W | **SS14** | 3.57 ea | ~0 | GUI (safety: 150mA→1A) |
+
+Why B swaps are NOT auto-applied: replacing a symbol/footprint means new pad
+geometry and a new symbol pin-map (e.g. MPU6050 QFN-24 → QMI8658A LGA-14,
+S3-WROOM → S2-WROOM different pad/GPIO map). Pointing fields at symbols/footprints
+that are not in the project libraries would fabricate new ERC/DRC and mislead —
+so they are specified here for the GUI engineer, not faked.
+
+## PART C — DRC settings (applied to `.kicad_pro`; JSON edit, safe)
+
+- `rules.min_clearance`: **0.0 → 0.2 mm**
+- `zones.min_clearance`: 0.1524 → **0.2 mm**
+- `rule_severities.copper_edge_clearance`: **ignore → error**
+- `rules.min_copper_edge_clearance`: 0.5 → **0.3 mm**
+
+C2–C6 (RF decoupling placement, pour narrowing, test points, motor bulk cap,
+split shared GPIO1 reset) are PCB geometry → **REMAINING GUI WORK**.
+C6: after S2 swap there ARE free GPIOs, so flow-reset and ToF-XSHUT SHOULD be
+split onto separate GPIOs (see README pinmap).
+
+## Verification results (REAL, not fabricated)
+
+**Authoring method (session 2):** KiCad's own `pcbnew` Python API (bundled at
+`KiCad\10.0\bin\python.exe`) — the authoritative headless editor. `kiutils`
+corrupts this `.kicad_pcb` and `kicad-skip` fails to parse it, so neither was
+used on the board; `pcbnew` + a custom balanced-paren `.kicad_sch` editor were.
+Every change validated by `kicad-cli` re-load.
+
+- **PCB deletions APPLIED via pcbnew:** 23 footprints removed (17 Part-A refs +
+  R6,R7,R11,R12,R13,C6 continuation parts), 104+ orphan tracks pruned.
+  Board loads clean, **0 unconnected pads, 0 footprint errors.** Footprint count
+  93 → 70.
+- **Schematic deletions APPLIED:** 23 symbol instances + 6 orphaned DTR/RTS local
+  labels + 15 provably-isolated dangling wires removed.
+- **ERC:** 21 → **9 errors.** Remaining 9 all require GUI rewiring: J1 CC1/CC2 (2,
+  until Micro-USB swap), J11 pin7/8 + J12 pin5 (3, until A5 sensor-reset hardwire/
+  split), U2 EN not-driven (1, baseline), + 3. NOT suppressed.
+- **DRC:** **523 errors** (499 clearance, 16 copper-edge, 8 keepout) — UNCHANGED by
+  the deletions because the 499 clearance errors are the board's pre-existing
+  sub-0.2 mm routing (the design was drawn under `min_clearance=0.0`). Fixing them
+  needs interactive re-routing (GUI).
+- **Firmware `idf.py build` esp32s2**: exit 0 — "Project build complete",
+  `ESPDrone.bin` = 814,784 B, 22% app free. QMI8658A scaffold compiles
+  (`libqmi8658.a`). S3/MPU6050 path untouched.
+
+## Tooling caveats (honest)
+
+- KiCad **10.0.8** used, not 9.x (per your decision). **Project file-format version
+  will bump** the moment the board/schematic is saved in the KiCad 10 GUI.
+- `kicad-cli` runs ERC/DRC/export but cannot author edits.
+- **PCB deletions done via `pcbnew` Python API** (verified). **Footprint/pad-count
+  swaps + all routing remain GUI**: module S3→S2 (no `ESP32-S2-WROOM` footprint in
+  the standard libs — only WROVER/MINI-1), MPU6050→QMI8658A (no QMI8658 footprint
+  shipped), SPX3819→AMS1117, USB-C→Micro, IRLML6344→AO3400A, 1N4148W→SS14.
+  Forcing bridge/testpoint/cap pads at guessed coordinates was tested and made DRC
+  worse (523→576) / risked shorts, so those are left to GUI per the hard rules.
+- **Session 3, hard safety evidence:** a pour-aware test-point placement attempt
+  produced **34 `shorting_items`** on scratch (test points landing inside GND/+BATT
+  copper pours). Test-point/bulk-cap placement on this pour-dense 2-layer board is
+  therefore confirmed **GUI-only** (requires pour cutout + routing); it was NOT
+  applied to the delivered board. Only the zero-geometry B4 AO3400A relabel was
+  applied (sch + pcb, DRC unchanged at 523, 0 unconnected).

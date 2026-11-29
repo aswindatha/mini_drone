@@ -1,0 +1,44 @@
+** Drc report for LieWingV2.6.C.kicad_pcb **
+** Created on 2026-11-30T03:11:52 **
+** Report includes: Errors **
+
+** Found 8 DRC violations **
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of SW1)
+    Rule: keepout area of SW1; error
+[items_not_allowed]: Items not allowed (keepout area of J2)
+    Rule: keepout area of J2; error
+[items_not_allowed]: Items not allowed (keepout area of J2)
+    Rule: keepout area of J2; error
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Board edge clearance violation
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clearance
+    - Silkscreen clipped by solder mask
+    - Silkscreen clipped by board edge
+    - Text height out of range
+    - Text thickness out of range
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+    - Footprint not found in libraries
+    - Footprint doesn't match copy in library
+
+** End of Report **
