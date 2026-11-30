@@ -194,3 +194,30 @@ in GUI) + 16 `copper_edge_clearance` + 8 `items_not_allowed` (pre-existing keepo
 overlaps). So the earlier "523" is superseded: **134 is the accurate fabrication DRC**.
 This advances the DRC/fabrication-readiness MUST items; the residual 110+16+8 remain
 REMAINING GUI WORK (routing/keepout nudging), plus B1/B3/B5/B6 swaps + TPs/caps.
+
+## Session 8 — headless ceiling reached (definitive)
+Third, most-sophisticated TP placer (`place_tps_v3.py`): segment-aware foreign-
+copper clearance (point-to-segment), same-net contact allowed so TPs connect.
+Placed 11 netted TPs on scratch, but DRC = **23 shorting_items / 198** vs the
+delivered 0/134. A point model cannot fully represent KiCad's filled-copper
+polygons + both-layer vias, so headless placement inevitably overlaps some foreign
+copper. **Not promoted.**
+
+Consolidated evidence across methods (all on scratch, never the delivered board):
+| technique | result | promoted? |
+|---|---|---|
+| footprint swap + escape tracks (v2) | 61-199 shorts | no |
+| swap + stub-delete (v3) | 199 shorts | no |
+| plain-data swap (works, but on routed board) | 199 shorts | no |
+| naive TP (v1) | 34 shorts | no |
+| pour-aware TP (v2) | 21 shorts | no |
+| segment-aware TP (v3) | 23 shorts | no |
+| net-aware re-pour (no swaps) | 134, **0 shorts** | **YES** |
+
+Conclusion: net-aware re-pour is a safe headless win (promoted). Every short-free
+footprint swap / TP / cap placement needs the KiCad GUI's live copper model +
+interactive routing — the constraint the objective declares. The delivered board
+stands at **134 DRC / 0 shorts / 0 unconnected / 0 footprint errors**, ERC **9**
+(needs the swaps + wire drawing). Full pad/net remap for the GUI pass in
+`NET-REMAP.md`; closing checklist in `VERIFY-BY-HAND.md`. This is the honest
+headless ceiling for the remaining MUST items.
