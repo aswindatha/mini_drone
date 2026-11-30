@@ -15,7 +15,9 @@ student/kit use. Wi-Fi ESP-NOW (phone) control, PCB-as-frame, 1S LiPo.
   errors**; footprint count 93 → 70.
 - **`.kicad_pro` DRC:** min_clearance 0.0→0.2 mm, edge severity ignore→error,
   edge clearance 0.3 mm, pour 0.2 mm.
-- **Reports (real):** `erc-report.txt` = **9 errors** (down from 21),
+- **Reports (real):** `erc-report.txt` = **1 error** (down from 9: no_connect on
+  J1-CC/IC1-CHRG/STDBY + `/IO1` reset hardwire on J11/J12; only U2 EN remains,
+  cleared by the AMS1117 symbol swap in the GUI),
   `drc-report.txt` = **134** (110 clearance needing re-route + 16 edge + 8 keepout,
   after net-aware re-fill of the stale `min_clearance=0.0` pour — see CHANGELOG S7).
   Original pre-refill count was 523 (inflated by stale saved fill).

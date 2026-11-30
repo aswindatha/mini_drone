@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\aswin\\Music\\drone\\hardware\\LieWingV2.6.C-ToyEdition\\LieWingV2.6.C.kicad_sch")
-		(date "2026-11-30T08:31:48")
+		(date "2026-11-30T08:34:14")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -8715,28 +8715,6 @@
 		)
 		(net
 			(code "62")
-			(name "unconnected-(J11-Pin_7-Pad7)")
-			(class "Default")
-			(node
-				(ref "J11")
-				(pin "7")
-				(pinfunction "Pin_7_7")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "63")
-			(name "unconnected-(J11-Pin_8-Pad8)")
-			(class "Default")
-			(node
-				(ref "J11")
-				(pin "8")
-				(pinfunction "Pin_8_8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "64")
 			(name "unconnected-(J11-Pin_9-Pad9)")
 			(class "Default")
 			(node
@@ -8747,18 +8725,7 @@
 			)
 		)
 		(net
-			(code "65")
-			(name "unconnected-(J12-Pin_5-Pad5)")
-			(class "Default")
-			(node
-				(ref "J12")
-				(pin "5")
-				(pinfunction "Pin_5_5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "66")
+			(code "63")
 			(name "unconnected-(J12-Pin_6-Pad6)")
 			(class "Default")
 			(node
@@ -8769,7 +8736,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "64")
 			(name "unconnected-(SW1-Pad5)")
 			(class "Default")
 			(node
@@ -8780,7 +8747,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "65")
 			(name "unconnected-(SW1-Pad6)")
 			(class "Default")
 			(node
@@ -8791,7 +8758,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "66")
 			(name "unconnected-(U7-EP-Pad25)")
 			(class "Default")
 			(node
@@ -8802,7 +8769,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "67")
 			(name "unconnected-(U7-NC_1-Pad2)")
 			(class "Default")
 			(node
@@ -8813,7 +8780,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "68")
 			(name "unconnected-(U7-NC_2-Pad3)")
 			(class "Default")
 			(node
@@ -8824,7 +8791,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "69")
 			(name "unconnected-(U7-NC_3-Pad4)")
 			(class "Default")
 			(node
@@ -8835,7 +8802,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "70")
 			(name "unconnected-(U7-NC_4-Pad5)")
 			(class "Default")
 			(node
@@ -8846,7 +8813,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "71")
 			(name "unconnected-(U7-NC_5-Pad14)")
 			(class "Default")
 			(node
@@ -8857,7 +8824,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "72")
 			(name "unconnected-(U7-NC_6-Pad15)")
 			(class "Default")
 			(node
@@ -8868,7 +8835,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "73")
 			(name "unconnected-(U7-NC_7-Pad16)")
 			(class "Default")
 			(node
@@ -8879,7 +8846,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "74")
 			(name "unconnected-(U7-NC_8-Pad17)")
 			(class "Default")
 			(node
@@ -8890,7 +8857,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "75")
 			(name "unconnected-(U7-RESV_1-Pad19)")
 			(class "Default")
 			(node
@@ -8901,7 +8868,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "76")
 			(name "unconnected-(U7-RESV_2-Pad21)")
 			(class "Default")
 			(node
@@ -8912,7 +8879,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "77")
 			(name "unconnected-(U7-RESV_3-Pad22)")
 			(class "Default")
 			(node
@@ -8923,7 +8890,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "78")
 			(name "unconnected-(U8-IO45-Pad26)")
 			(class "Default")
 			(node
@@ -8934,7 +8901,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "79")
 			(name "unconnected-(U8-IO46-Pad16)")
 			(class "Default")
 			(node
@@ -8945,7 +8912,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "80")
 			(name "unconnected-(U8-IO47-Pad24)")
 			(class "Default")
 			(node
@@ -8953,6 +8920,29 @@
 				(pin "24")
 				(pinfunction "IO47_24")
 				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "81")
+			(name "{slash}IO1")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
 			)
 		)
 	)

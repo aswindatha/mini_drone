@@ -17,7 +17,8 @@ untouched. Verified applied to the delivered copy
 - **Pour re-fill (net-aware):** DRC 523 → 134, 0 shorts, 0 unconnected, 0 footprint
   errors (`drc-report.txt`).
 - **ERC cleanup:** `no_connect` on J1 CC1/CC2 + IC1 CHRG/STDBY, orphan `#PWR0122`
-  removed → ERC 9 → 4 (`erc-report.txt`).
+  removed, and `/IO1` global labels on J11 p7/8 + J12 p5 (A5 reset hardwire). **ERC
+  9 -> 1** (`erc-report.txt`).
 - **Firmware:** `esp32s2` target + `components/drivers/i2c_devices/qmi8658/` scaffold;
   `idf.py build` exit 0. S3 source untouched.
 - Docs: `CHANGELOG.md`, `README.md` (S2 pinmap + native-USB flash + REMAINING GUI
@@ -71,6 +72,6 @@ hard constraint).
 
 ## 4. Deliverable state
 `toy-edition-v2 @ <HEAD>`: board = 70 footprints, **DRC 134 / 0 shorts / 0 unconnected
-/ 0 footprint errors**; **ERC 4** (all GUI: U2 EN + J11×2 + J12×1). Original untouched.
-Build: `idf.py build` esp32s2 exit 0. This is the final headless state; goal blocked
-on GUI authoring. No further headless iterations will be attempted.
+/ 0 footprint errors**; **ERC 1** (U2 EN — pre-existing baseline, cleared by the
+AMS1117 symbol swap in the GUI). Original untouched. Build: `idf.py build` esp32s2
+exit 0. This is the final headless state; goal blocked on GUI authoring.

@@ -24947,4 +24947,31 @@
 		(at 144.78 36.83)
 		(uuid "toyNC-3")
 	)
+	(global_label "/IO1"
+		(at 137.16 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "toyGL-0")
+	)
+	(global_label "/IO1"
+		(at 137.16 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "toyGL-1")
+	)
+	(global_label "/IO1"
+		(at 156.21 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "toyGL-2")
+	)
 )

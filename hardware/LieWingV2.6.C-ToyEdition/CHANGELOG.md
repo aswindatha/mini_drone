@@ -242,3 +242,12 @@ promoted.** The board stays the 134-DRC/0-short re-poured state.
 
 Net: one MUST-list direction (ERC-clean) advanced 9->4 headlessly; ERC=0 and the
 applied footprint swaps still require the KiCad GUI. See FINAL-HANDOFF.md.
+
+## Session 10 — /IO1 reset hardwire labels -> ERC 4 -> 1 (PROMOTED)
+Added `global_label "/IO1"` at J11 pin7, J11 pin8, J12 pin5 (legitimate realization
+of A5's net-short: these sensor-reset pins joined /IO1 through the now-deleted
+R28/R29/R30). **ERC 4 -> 1** on the real `.kicad_sch`; netlist re-export still 0
+stale refs; KiCad re-parses. Remaining **1 = U2 EN not-driven** — a pre-existing
+baseline ERC, cleared by the SPX3819->AMS1117-3.3 symbol swap (GUI: pin geometry
++ EN/BP wire removal). So the "schematic ERC-clean" MUST item is now 1 error from
+done, all remaining work documented in FINAL-HANDOFF.md §2.
