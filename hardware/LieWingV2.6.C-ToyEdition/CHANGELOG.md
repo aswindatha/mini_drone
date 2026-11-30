@@ -100,6 +100,13 @@ Every change validated by `kicad-cli` re-load.
   therefore confirmed **GUI-only** (requires pour cutout + routing); it was NOT
   applied to the delivered board. Only the zero-geometry B4 AO3400A relabel was
   applied (sch + pcb, DRC unchanged at 523, 0 unconnected).
+- **Session 5, second technique:** re-attempted TPs with the correct order
+  (`place_tps_v2.py`: unfill zones -> geometric clearance vs pads+track endpoints ->
+  ZONE_FILLER refill so pour retracts around pads). Result: **34 -> 21 shorting_items,
+  still not 0** — residual shorts are TP pads on foreign-net *track segments passing
+  between endpoints*, which a point-distance scan cannot clear. Confirms short-free
+  signal-TP/cap placement needs an interactive/routing-aware placer = GUI. NOT applied
+  to the delivered board (still 0-short / 523 / 0-unconnected).
 
 ## Session 4 — B1/B3/B5/B6 footprint-swap experiment (v2, on SCRATCH only)
 Ran the user's spec: `strip pours → swap footprint (real lib .kicad_mod via
