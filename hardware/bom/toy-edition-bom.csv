@@ -1,16 +1,16 @@
 Ref,Value,Footprint,Qty,Robu URL,Robu Price (INR),Notes,Stock Status
-U8,ESP32-S2-WROOM-1 (target),SMD module,1,https://robu.in/espressif-esp32-s2-mini-2-n4r2-module,339,"[external] robu stocks S2-MINI-2/SOLO-2, not S2-WROOM-1; footprint differs from S3 -> PCB re-layout (GUI)",in
-U7,QMI8658A 6-axis IMU,LGA-14,1,https://robu.in/qmi8658a-qst-lga-14-lga-14-accelerometers-rohs,135,replaces MPU6050 (was 386). I2C addr 0x6A. fallback MPU6050 module if out,out
-IC1,TP4056 charger (KEEP),SOIC-8,1,https://robu.in/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-mini-usb,49,[external] bare IC ~Rs8 at LCSC; robu sells module only. REQUIRED for 1S safety,in
-U2,AMS1117-3.3 LDO (KEEP),SOT-223,1,https://robu.in/ams1117-1-8-advanced-monolithic-systems-1-8v-1a-ldo-voltage-regulator,12,replaces SPX3819. 1.1V dropout: marginal <3.4V cell. Low-noise option = keep SPX3819 (Rs27) as BOM flag,in
-"T1,T2,T3,T4",AO3400A N-ch motor FET,SOT-23,4,https://robu.in/ao3406-hxy-mosfet-30v-5-8a-1-n-channel-sot-23-3l-mosfets-rohs,11,replaces IRLML6344 (not stocked). [approx] robu lists AO3406 (30V/5.8A). keep 100R gate R,in
-"D2,D3,D4,D5",SS14 Schottky flyback,SMA,4,https://robu.in/ss34-b-diode-reel-of-3000,3.57,"replaces 1N4148W (150mA, under-rated). [approx] robu lists SS34. cathode->motor+, anode->GND",in
-J1,Micro-USB-B receptacle,Through-hole,1,https://robu.in/micro-usb-type-b-female-5-pin-through-hole-connector,3.37,replaces USB-C; CC resistors R1/R2 removed,in
-J2,JST-XH battery connector,XH-2AW,1,https://robu.in/jst-xh-2-54mm-3-pin-female-housing-connector,31,[approx] 2-pin XH; KEEP battery input,in
-LED1,Single RGB (WS2812) or 1 LED,0603,1,https://robu.in/0805-surface-mount-led-red-50-pcs,0.89,replaces LED1-LED6 (5 LEDs removed),in
-SW1,Power slide switch,Slide SMD,1,https://robu.in/slide-switch-sk-09,8,[approx] KEEP,in
-SW2,BOOT tactile,Tactile,1,https://robu.in/6x6x5mm-tactile-push-button-switch-pack-of-20,1.3,GPIO0 + 5.1k PD added for USB-JTAG boot,in
-SW3,RESET tactile,Tactile,1,https://robu.in/6x6x5mm-tactile-push-button-switch-pack-of-20,1.3,EN + 10k PU + 1uF to GND (auto-reset via native USB),in
-PASSIVES,R/C set,0603/0805/elec,1,https://robu.in/?s=0603+resistor+pack,40,"[approx group] 4x100R gate, LED R, 4x I2C 10k, 2x ADC 100k, 1.2k PROG, decoupling, BOOT 5.1k, EN 10k, LDO 10uF-in/22uF-out, motor bulk 100uF elec + 100nF",in
-TP-*,"Test points (3V3,BATT,GNDx2,TX,RX,BOOT,EN,4x gate)",1.5mm pad,11,,0,"on-board copper, no BOM cost; placed by GUI",n/a
-TOTAL (robu single-unit),,,,,,,679.14
+U8,ESP32-S2-WROOM (target),RF_Module:ESP32-S2-WROVER,1,https://robu.in/espressif-esp32-s2-wroom-1-n8r2-module,339,[external] robu stocks S2-MINI-2/SOLO-2; KiCad has ESP32-S2-WROVER footprint (==WROOM padout). Footprint swap feasible; pad-net re-route pending (see CHANGELOG v2 test).,in (as S2-MINI-2)
+U7,MPU6050,Package_QFP:QFN-24-1EP_4x4mm_P0.5mm,1,https://robu.in/mpu-6050-qfn-24-3-axis-gyro-accelerometer-ic,386,"PRIMARY (kept). QMI8658A is a future cost-down: [external, backorder] ~Rs135, out of stock, no datasheet in repo, no KiCad footprint.",in
+IC1,TP4056 (KEEP),Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,1,https://robu.in/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-mini-usb,49,[external] bare IC ~Rs8 at LCSC; robu sells module only. REQUIRED for 1S safety. PROG=1.2k ~1A.,in
+U2,AMS1117-3.3 (KEEP),Package_TO_SOT_SMD:SOT-223-3_TabPin2,1,https://robu.in/ams1117-3-3-positive-voltage-regulators,12,B3 target; SOT-223-3 footprint EXISTS. Swap feasible; needs 10uF-in/22uF-out + VIN=+BATT re-route (v2 test: shorts -> GUI).,in
+"T1,T2,T3,T4",AO3400A,Package_TO_SOT_SMD:SOT-23,4,https://robu.in/ao3406-hxy-mosfet-30v-5-8a-1-n-channel-sot-23-3l-mosfets-rohs,11,"B4 DONE (relabel sch+pcb). Same SOT-23 geometry, zero routing impact. [approx] robu lists AO3406.",in
+"D2,D3,D4,D5",SS14 Schottky,Diode_SMD:D_SMA,4,https://robu.in/ss34-b-diode-reel-of-3000,3.57,B6 target; D_SMA footprint EXISTS. Upsized from under-rated 1N4148W (150mA). Swap pads 4mm vs 2mm -> re-route pending (v2 test: shorts -> GUI).,in (SS34 shown)
+J1,Micro-USB,Connector_USB:USB_Micro-B_Amphenol_10118194_Horizontal,1,https://robu.in/micro-usb-type-b-female-5-pin-through-hole-connector,3.37,B5 target; USB_Micro-B footprint EXISTS. Replaces USB-C; CC resistors removed. Re-route/shield pending (v2 test: shorts -> GUI).,in
+J2,JST-XH battery,Connector_JST:JST_XH_B2B-XH-A_1x02,1,https://robu.in/jst-xh-2-54mm-3-pin-female-housing-connector,31,[approx] 2-pin XH housing,in
+LED1,Single RGB,LED_SMD:LED_RGB_5050,1,https://robu.in/0805-surface-mount-led-red-50-pcs,0.89,One RGB replaces LED1-6 (5 removed),in
+SW1,Power slide,Button_Switch_SMD:SW_SS_22D18G2,1,https://robu.in/slide-switch-sk-09,8,[approx] KEEP,in
+SW2,BOOT tactile,Button_Switch_SMD:SW_Push_1P1T_NO_SPST,1,https://robu.in/6x6x5mm-tactile-push-button-switch-pack-of-20,1.3,GPIO0 + 5.1k PD,in
+SW3,RESET tactile,Button_Switch_SMD:SW_Push_1P1T_NO_SPST,1,https://robu.in/6x6x5mm-tactile-push-button-switch-pack-of-20,1.3,EN + 10k PU + 1uF,in
+PASSIVES,R/C set,0603/0805/elec,1,https://robu.in/?s=0603+resistor+pack,40,"[approx group] 4x100R gate, LED R, I2C pull-ups, ADC divider, PROG 1.2k, BOOT 5.1k, EN 10k+1uF, module 1uF+100nF VDD, LDO 10uF-in/22uF-out, motor bulk 100uF+100nF",in
+TP-*,Test points (11),Testpoint:TestPoint_Pad_1.5x1.5mm,11,,0,C4: placed+netted attempt produced 34 shorts (pads in pours) -> pour-aware GUI placement required,n/a
+TOTAL (robu single-unit),,,,,,,930.14

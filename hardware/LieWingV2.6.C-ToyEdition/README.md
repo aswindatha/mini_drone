@@ -22,12 +22,16 @@ student/kit use. Wi-Fi ESP-NOW (phone) control, PCB-as-frame, 1S LiPo.
   (`components/drivers/i2c_devices/qmi8658/`, builds as `libqmi8658.a`).
 
 ## What is NOT done (cannot be done safely headless)
-**Footprint/pad-count swaps and ALL copper routing remain GUI work.** Deletions
-were applied programmatically, but KiCad has no `ESP32-S2-WROOM` or `QMI8658`
-footprint in the standard libs, and forcing new pads/caps/bridges at guessed
-coordinates measurably worsened DRC (523→576) and risked shorts. The remaining
-9 ERC errors (J1 CC, J11/J12 reset, U2 EN) need schematic wire drawing. See
-**REMAINING GUI WORK** below and `VERIFY-BY-HAND.md`.
+**Footprint swaps B1/B3/B5/B6 are feasible but NOT applied (0-shorts gate failed
+on scratch); test points/caps need pour-aware placement; all routing remains GUI.**
+Deletions were applied programmatically (sch+pcb via `pcbnew`). **Correction:**
+KiCad DOES ship `ESP32-S2-WROVER` (==WROOM padout), `D_SMA`, `SOT-223-3`, and
+`USB_Micro-B` footprints — footprint *availability* is not the blocker. The v2
+experiment (strip pours → swap → escape → refill) measured **61 (small) / 199 (full)
+shorting_items**, because swapped pads land on pre-existing foreign-net tracks at
+different geometry. Clearing that needs de-route + interactive re-route — the
+explicit tooling limit. Net-remap detail in `NET-REMAP.md`. (QMI8658A has no
+footprint/datasheet → kept MPU6050.) See `VERIFY-BY-HAND.md`.
 
 ## Proposed ESP32-S2-WROOM pin map (NOT yet applied to the netlist)
 ESP32-S2-WROOM pads 26–32 are wired to on-module SPI flash and MUST NOT be used.

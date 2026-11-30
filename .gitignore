@@ -36,3 +36,6 @@ firmware/managed_components/
 Thumbs.db
 .DS_Store
 firmware/sdkconfig.old
+
+# Toy Edition headless-swap experiment scratch (not deliverable)
+hardware/LieWingV2.6.C-ToyEdition/scratch/

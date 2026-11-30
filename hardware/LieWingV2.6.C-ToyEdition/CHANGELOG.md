@@ -88,15 +88,41 @@ Every change validated by `kicad-cli` re-load.
 - KiCad **10.0.8** used, not 9.x (per your decision). **Project file-format version
   will bump** the moment the board/schematic is saved in the KiCad 10 GUI.
 - `kicad-cli` runs ERC/DRC/export but cannot author edits.
-- **PCB deletions done via `pcbnew` Python API** (verified). **Footprint/pad-count
-  swaps + all routing remain GUI**: module S3→S2 (no `ESP32-S2-WROOM` footprint in
-  the standard libs — only WROVER/MINI-1), MPU6050→QMI8658A (no QMI8658 footprint
-  shipped), SPX3819→AMS1117, USB-C→Micro, IRLML6344→AO3400A, 1N4148W→SS14.
-  Forcing bridge/testpoint/cap pads at guessed coordinates was tested and made DRC
-  worse (523→576) / risked shorts, so those are left to GUI per the hard rules.
+- **PCB deletions done via `pcbnew` Python API** (verified). **CORRECTION (session 4):**
+  the earlier claim "KiCad ships no ESP32-S2/SS14/SOT-223/Micro-USB footprint" was
+  WRONG. Verified present: `RF_Module:ESP32-S2-WROVER` (== WROOM padout),
+  `Diode_SMD:D_SMA`, `Package_TO_SOT_SMD:SOT-223-3_TabPin2`,
+  `Connector_USB:USB_Micro-B_*` — all instantiated as real footprints headlessly.
+  So footprint *availability* was never the blocker for B1/B3/B5/B6.
 - **Session 3, hard safety evidence:** a pour-aware test-point placement attempt
   produced **34 `shorting_items`** on scratch (test points landing inside GND/+BATT
   copper pours). Test-point/bulk-cap placement on this pour-dense 2-layer board is
   therefore confirmed **GUI-only** (requires pour cutout + routing); it was NOT
   applied to the delivered board. Only the zero-geometry B4 AO3400A relabel was
   applied (sch + pcb, DRC unchanged at 523, 0 unconnected).
+
+## Session 4 — B1/B3/B5/B6 footprint-swap experiment (v2, on SCRATCH only)
+Ran the user's spec: `strip pours → swap footprint (real lib .kicad_mod via
+temp-board parse) → assign pad nets → straight 0.2mm escape tracks → refill →
+kicad-cli DRC`. Scripts: `skill/toytools/apply_toy_pcb_v2.py`.
+
+Real DRC `shorting_items` vs the 0-short baseline:
+| variant | shorting | solder_mask_bridge | clearance | unconnected |
+|---|---|---|---|---|
+| baseline (committed) | 0 | 0 | 499 | 0 |
+| full swap (incl. U8 S2) | **199** | 199 | 294 | 38 |
+| small swap (U2/J1/D2-5, no U8) | **61** | 86 | 117 | 10 |
+
+Root cause (corrected): unfilling removes pad-vs-POUR shorts, but the new footprints
+have different pad geometry than the parts they replace, so their pads land on
+pre-existing top-layer **tracks/vias of foreign nets** → shorts that pour-stripping
+cannot clear. Straight escape segments then add `tracks_crossing`/
+`solder_mask_bridge`. Reaching 0 requires **deleting the connected stubs in each
+swap region and interactively re-routing** — i.e. real re-layout/routing, exactly
+the boundary the objective scopes OUT ("you cannot do interactive PCB routing").
+
+**Decision:** the 0-new-shorts gate FAILED, so (per instruction) B1/B3/B5/B6 are
+handed to GUI as REMAINING WORK with a full net-remap table. The failed v2 boards
+were NOT applied to `LieWingV2.6.C-ToyEdition/LieWingV2.6.C.kicad_pcb` (scratch
+only); the delivered board remains the verified 0-short / 523-clearance state.
+B2: kept **MPU6050** (QMI8658A out of stock, no datasheet/footprint → external).
