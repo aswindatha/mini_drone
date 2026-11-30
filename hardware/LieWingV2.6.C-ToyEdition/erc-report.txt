@@ -1,16 +1,7 @@
-ERC report (2026-11-30T03:49:30, Encoding UTF8)
+ERC report (2026-11-30T08:31:47, Encoding UTF8)
 Report includes: Errors
 
 ***** Sheet /
-[pin_not_connected]: Pin not connected
-    ; error
-    @(36.83 mm, 107.95 mm): Symbol #PWR0122 Hidden pin 1 [GND, Power input, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(41.91 mm, 36.83 mm): Symbol J1 Pin A5 [CC1, Bidirectional, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(41.91 mm, 39.37 mm): Symbol J1 Pin B5 [CC2, Bidirectional, Line]
 [pin_not_driven]: Input pin not driven by any Output pins
     ; error
     @(66.04 mm, 34.29 mm): Symbol U2 Pin 3 [EN, Input, Line]
@@ -22,15 +13,9 @@ Report includes: Errors
     @(137.16 mm, 182.88 mm): Symbol J11 Pin 8 [Pin_8, Passive, Line]
 [pin_not_connected]: Pin not connected
     ; error
-    @(144.78 mm, 34.29 mm): Symbol IC1 Pin 7 [~{CHRG}, Passive, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(144.78 mm, 36.83 mm): Symbol IC1 Pin 6 [~{STDBY}, Passive, Line]
-[pin_not_connected]: Pin not connected
-    ; error
     @(156.21 mm, 182.88 mm): Symbol J12 Pin 5 [Pin_5, Passive, Line]
 
- ** ERC messages: 9  Errors 9  Warnings 0
+ ** ERC messages: 4  Errors 4  Warnings 0
 
  ** Ignored checks:
     - Global label only appears once in the schematic

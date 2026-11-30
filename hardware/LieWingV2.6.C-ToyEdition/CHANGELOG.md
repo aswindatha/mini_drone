@@ -221,3 +221,24 @@ stands at **134 DRC / 0 shorts / 0 unconnected / 0 footprint errors**, ERC **9**
 (needs the swaps + wire drawing). Full pad/net remap for the GUI pass in
 `NET-REMAP.md`; closing checklist in `VERIFY-BY-HAND.md`. This is the honest
 headless ceiling for the remaining MUST items.
+
+## Session 9 — user's two remaining avenues, run + measured
+**Avenue 1 (region de-route + swap, `region_swap.py`, per-process, single final
+ZONE_FILLER):** deleted each old footprint's bbox copper (D2 removed 40 segs, D3/4
+27, D5 32) then swapped + assigned nets. Result on scratch: **19 shorting_items /
+330 DRC / 74 unconnected.** Only D2–D5 placed; U2/J1/U8 did not (larger pad
+geometry reaches foreign copper just outside the old bbox). **Not 0 shorts → NOT
+promoted.** The board stays the 134-DRC/0-short re-poured state.
+
+**Avenue 2 (schematic ERC cleanup, `edit_sch.py nc/delpwr`) — WORKED, PROMOTED:**
+- Verified KiCad symbols: `Regulator_Linear:AMS1117*` present; `RF_Module` has
+  `ESP32-S2-WROVER` (no exact S2-WROOM symbol).
+- Added `no_connect` on J1 CC1/CC2 + IC1 CHRG/STDBY (legitimate annotation for
+  pins made unused by the B5 USB change and A3 LED removal), deleted orphan
+  `#PWR0122`. **ERC 9 -> 4** (regenerated `erc-report.txt`; netlist re-export still
+  0 stale refs).
+- Remaining 4 = GUI: U2 EN (needs SPX3819->AMS1117 symbol swap = pin geometry +
+  wires), J11 p7/p8 + J12 p5 (needs A5 reset hardwire = global-label wiring).
+
+Net: one MUST-list direction (ERC-clean) advanced 9->4 headlessly; ERC=0 and the
+applied footprint swaps still require the KiCad GUI. See FINAL-HANDOFF.md.

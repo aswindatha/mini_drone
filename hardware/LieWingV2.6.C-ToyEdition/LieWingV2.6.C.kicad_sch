@@ -20937,72 +20937,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Library:GND")
-		(at 36.83 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b0863d92-5137-498b-bc57-926d9f85f7bb")
-		(property "Reference" "#PWR0122"
-			(at 36.83 114.3 0)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 36.957 111.2012 90)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 36.83 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 36.83 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0b860e8c-b73c-490d-a97d-73be54a8f3e8")
-		)
-		(instances
-			(project "DroneV2.5C"
-				(path "/c0e3a96a-f17e-45ed-a90b-138806a8d360"
-					(reference "#PWR0122")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_name "SI2302DS-T1_1")
 		(lib_id "Library:SI2302DS-T1_1")
@@ -24996,4 +24931,20 @@
 		)
 	)
 	(embedded_fonts no)
+	(no_connect
+		(at 41.91 36.83)
+		(uuid "toyNC-0")
+	)
+	(no_connect
+		(at 41.91 39.37)
+		(uuid "toyNC-1")
+	)
+	(no_connect
+		(at 144.78 34.29)
+		(uuid "toyNC-2")
+	)
+	(no_connect
+		(at 144.78 36.83)
+		(uuid "toyNC-3")
+	)
 )
