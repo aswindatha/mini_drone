@@ -16,7 +16,9 @@ student/kit use. Wi-Fi ESP-NOW (phone) control, PCB-as-frame, 1S LiPo.
 - **`.kicad_pro` DRC:** min_clearance 0.0→0.2 mm, edge severity ignore→error,
   edge clearance 0.3 mm, pour 0.2 mm.
 - **Reports (real):** `erc-report.txt` = **9 errors** (down from 21),
-  `drc-report.txt` = **523** (499 clearance are pre-existing sub-0.2 mm routing).
+  `drc-report.txt` = **134** (110 clearance needing re-route + 16 edge + 8 keepout,
+  after net-aware re-fill of the stale `min_clearance=0.0` pour — see CHANGELOG S7).
+  Original pre-refill count was 523 (inflated by stale saved fill).
   Netlist export + diff in `NETLIST-DIFF.md` (85→62 refs, all 23 deletions gone).
 - **Firmware:** `idf.py build` for **esp32s2** → exit 0; QMI8658A scaffold added
   (`components/drivers/i2c_devices/qmi8658/`, builds as `libqmi8658.a`).

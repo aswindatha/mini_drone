@@ -177,3 +177,20 @@ BUT promotion is NOT trustworthy, on real DRC evidence:
 trustworthy 0-short / 523 / 0-unconnected baseline. B1/B3/B5/B6 + TPs/caps remain
 REMAINING GUI WORK — see `NET-REMAP.md` (exact pad/net table) and
 `VERIFY-BY-HAND.md`.
+
+## Session 7 — net-aware pour re-fill promoted (DRC 523 -> 134, SAFE)
+Re-tested the 523->138 drop WITHOUT any footprint swap (`refill_only.py`: just
+`ZONE_FILLER.Fill` on the unchanged 70-footprint board). Result identical: **134
+DRC, 0 shorting_items, 0 unconnected, 0 footprint errors.** Diagnosis: the baseline
+499 `clearance` was largely **stale saved fill** — the original board was poured
+under `min_clearance=0.0`, and `kicad-cli` DRC scores the *saved* fill against the
+new 0.2 mm rules without re-pouring. A correct net-aware re-fill retracts copper to
+honour 0.2 mm, which is the intended maintenance after tightening DRC, and **cannot
+create shorts** (fill is net-aware). Verified: board reloads in KiCad, 70 footprints
+intact, outline unchanged.
+**Promoted to the delivered board** (`refill_only.py`), and regenerated
+`drc-report.txt`. Remaining 134 = 110 `clearance` (genuine trace/spacing to re-route
+in GUI) + 16 `copper_edge_clearance` + 8 `items_not_allowed` (pre-existing keepout
+overlaps). So the earlier "523" is superseded: **134 is the accurate fabrication DRC**.
+This advances the DRC/fabrication-readiness MUST items; the residual 110+16+8 remain
+REMAINING GUI WORK (routing/keepout nudging), plus B1/B3/B5/B6 swaps + TPs/caps.
