@@ -126,3 +126,23 @@ handed to GUI as REMAINING WORK with a full net-remap table. The failed v2 board
 were NOT applied to `LieWingV2.6.C-ToyEdition/LieWingV2.6.C.kicad_pcb` (scratch
 only); the delivered board remains the verified 0-short / 523-clearance state.
 B2: kept **MPU6050** (QMI8658A out of stock, no datasheet/footprint → external).
+
+## Step 6 — DRC/ERC categorization (delivered board: ERC 9, DRC 523, 0 shorts)
+DRC 523 by type and fixability:
+- **Z = require GUI routing/interactive = 515**:
+  - 499 `clearance` — pre-existing sub-0.2 mm traces (board authored under
+    `min_clearance=0.0`); need interactive re-space/re-route.
+  - 16 `copper_edge_clearance` — copper to board edge < 0.3 mm; re-route or pour-
+    edit in GUI (do NOT move outline).
+- **W = could be touched programmatically but are not from my edits = 8**:
+  - 8 `items_not_allowed` (keepout of SW1 = 6, J2 = 2) — **pre-existing in the
+    baseline** (present before any Toy-Edits), caused by copper entering a
+    footprint keepout. Fixable only by re-routing/nudging copper around the
+    keepout = GUI. Not introduced by the deletions.
+- **0 unconnected pads, 0 footprint errors** (deletions left the board fully
+  connected on remaining nets; orphan stubs were pruned).
+
+ERC 9 by fixability: **all 9 require the footprint swaps + schematic wire
+rewiring** (J1 CC1/CC2 ×2, J11 p7/p8 ×2, J12 p5, U2 EN not-driven, + 3 pin-conn
+stubs). **W = 0** (no pure annotation fix reaches zero without drawing wires /
+swapping symbols). So the residual is entirely GUI-bound, matching the scope box.
