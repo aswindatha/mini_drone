@@ -153,3 +153,27 @@ ERC 9 by fixability: **all 9 require the footprint swaps + schematic wire
 rewiring** (J1 CC1/CC2 ×2, J11 p7/p8 ×2, J12 p5, U2 EN not-driven, + 3 pin-conn
 stubs). **W = 0** (no pure annotation fix reaches zero without drawing wires /
 swapping symbols). So the residual is entirely GUI-bound, matching the scope box.
+
+## Session 6 — headless swap mechanism SOLVED, but not safely promotable
+Built `swap_two.py` (plain-data pad transfer: extract pad geometry from a temp
+board, rebuild with `pcbnew.FOOTPRINT(board)` on the main board, assign nets).
+This **works**: D2–D5, U2 (SOT-223-3), J1 (USB_Micro-B) placed with correct
+pad→net assignment (U8 module failed to build). So the earlier "cannot swap
+footprints headless" limitation was a SWIG proxy/typing issue, now solved —
+footprint swap + pad-to-net assignment IS achievable headless.
+
+BUT promotion is NOT trustworthy, on real DRC evidence:
+- Full swap set (D2-5+U2+J1+U8): **199 shorting_items / 1058 DRC / 49 unconnected**
+  — swapped pads land on pre-existing copper; needs interactive re-route.
+- B6-only appears clean (0 shorts, 0 unconnected) but total DRC **523 -> 138** and
+  clearance **499 -> 110**. That drop is a **zone-fill artifact**: the mandated
+  `Unfill -> ZONE_FILLER.Fill` cycle re-pours ALL copper with different effective
+  clearances, so DRC is non-comparable to baseline — NOT a real fix. Promoting it
+  would silently rewrite every pour on the board.
+
+**Final conclusion:** headless footprint swap + pad-net assignment is achievable
+(proven here), but a *verifiably safe* swapped+routed board requires the KiCad GUI
+(native consistent fill + interactive de-route). Delivered board kept at the
+trustworthy 0-short / 523 / 0-unconnected baseline. B1/B3/B5/B6 + TPs/caps remain
+REMAINING GUI WORK — see `NET-REMAP.md` (exact pad/net table) and
+`VERIFY-BY-HAND.md`.
